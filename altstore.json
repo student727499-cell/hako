@@ -1,0 +1,39 @@
+{
+ "name": "Hako",
+ "subtitle": "Hako for iPhone and iPad",
+ "description": "Hako is a little box for the things you are moving around: share photos, files, links and text into it from any app, keep them in one place and send them on together. New versions of Hako appear here.",
+ "iconURL": "https://student727499-cell.github.io/hako/assets/hako-icon.png",
+ "website": "https://student727499-cell.github.io/hako/",
+ "tintColor": "#5E59F2",
+ "apps": [
+  {
+   "name": "Hako",
+   "bundleIdentifier": "com.yusufxon.hako.mobile",
+   "developerName": "Hako",
+   "subtitle": "A box for your files",
+   "localizedDescription": "A little box for the things you are moving around. In any app tap Share → Hako: photos, videos, documents, links and text, several at once. Everything waits in one place, newest first, and Send All gets it to anyone with AirDrop, Messages, Telegram or Mail. On iOS 18 Hako waits in the Dynamic Island and on the Lock Screen. Name the shelf, take things back with Undo, and get a small joke when you add the same thing twice. In 19 languages, Uzbek and Khorezm Uzbek among them. No account, no ads, no internet: everything stays on your iPhone.",
+   "iconURL": "https://student727499-cell.github.io/hako/assets/hako-icon.png",
+   "tintColor": "#5E59F2",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "0.4.1",
+     "buildVersion": "5",
+     "date": "2026-12-12",
+     "localizedDescription": "The first version on AltStore. Things shared with Share → Hako now reach the app when AltStore signs Hako with your own Apple ID.",
+     "downloadURL": "https://student727499-cell.github.io/hako/download/Hako-0.4.1.ipa",
+     "size": 1446174,
+     "sha256": "c82258407d2628f2d6e40203a92e6d63a6df6c6a9b0f452cc17f7d3ab3129311",
+     "minOSVersion": "17.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [
+     "com.apple.security.application-groups"
+    ],
+    "privacy": {}
+   }
+  }
+ ],
+ "news": []
+}

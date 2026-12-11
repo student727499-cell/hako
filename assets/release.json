@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-12",
+ "mac": {
+  "version": "0.11.2",
+  "build": "13",
+  "file": "download/Hako-mac.zip",
+  "size": 1866738,
+  "sha256": "051554789950dbb3579d5b0d8da281db27a74fc2028c70a0b1c1d6831088bbe9",
+  "minimum": "macOS 14"
+ },
+ "android": {
+  "version": "0.5.0",
+  "build": "5",
+  "file": "download/Hako.apk",
+  "size": 1627399,
+  "sha256": "1e2c42900190fc24917405b61b0a85d7a384866a898bccb23c69004189cd296b",
+  "minimum": "Android 8.0",
+  "certificateSha256": "55ccd59452d60fd5f1a3730094f0a8dd8770144dffaddf2bb2d963b65c90032a"
+ },
+ "ios": {
+  "version": "0.4.1",
+  "build": "5",
+  "file": "download/Hako.ipa",
+  "size": 1446174,
+  "sha256": "c82258407d2628f2d6e40203a92e6d63a6df6c6a9b0f452cc17f7d3ab3129311",
+  "minimum": "iOS 17"
+ }
+}

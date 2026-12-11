@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title data-i18n="title">Hako — Mac, Android va iPhone uchun fayl qutisi</title>
+  <meta name="description" content="Hako — faylni sudrab turib silkitsangiz chiqadigan kichik quti. Narsalarni tashlab qoʻyasiz, keyin kerakli joyga olib borasiz yoki yuborasiz. Mac, Android va iPhone uchun bepul.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hako">
+  <meta property="og:url" content="https://student727499-cell.github.io/hako/">
+  <meta property="og:title" content="Hako — Mac, Android va iPhone uchun fayl qutisi">
+  <meta property="og:description" content="Faylni silkiting — quti paydo boʻladi. Mac, Android va iPhone uchun bepul.">
+  <meta property="og:image" content="https://student727499-cell.github.io/hako/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/i18n.js" defer></script>
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="" width="30" height="30"><span>Hako</span></a>
+    <nav class="langs" data-i18n-label="language" aria-label="Til">
+      <button type="button" data-lang="uz" lang="uz">Oʻzbekcha</button>
+      <button type="button" data-lang="ru" lang="ru">Русский</button>
+      <button type="button" data-lang="en" lang="en">English</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1 data-i18n="heroTitle">Faylni silkiting&nbsp;— quti paydo boʻladi.</h1>
+        <p class="lead" data-i18n="lead">Hako — qoʻlingizdagi narsalar uchun kichik quti. Faylni sudrab turib sichqonchani silkitsangiz, kursor ostida quti chiqadi: tashlab qoʻyasiz, kerakli joyga borasiz va olib ketasiz. Telefonda quti ekran chetida kutib turadi. Bepul.</p>
+        <div class="actions">
+          <a class="button primary" data-platform="mac" href="download/Hako-mac.zip" download data-i18n="downloadMac">Mac uchun yuklab olish</a>
+          <a class="button" data-platform="android" href="download/Hako.apk" download data-i18n="downloadAndroid">Android uchun yuklab olish</a>
+          <a class="button" data-platform="iphone" href="#iphone" data-i18n="installIphone">iPhone’ga oʻrnatish</a>
+        </div>
+        <p class="fine"><span data-i18n="requirements">macOS 14 yoki yangisi (Apple Silicon va Intel). Android 8.0 yoki yangisi. iPhone va iPad uchun iOS 17 yoki yangisi.</span> <span id="version"></span></p>
+      </div>
+
+      <div class="scene" aria-hidden="true">
+        <svg viewBox="0 0 512 512" focusable="false">
+          <defs>
+            <linearGradient id="hako-bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#7f8dff"/>
+              <stop offset="0.5" stop-color="#6a6cf8"/>
+              <stop offset="1" stop-color="#7d55f0"/>
+            </linearGradient>
+            <radialGradient id="hako-glow" cx="0.28" cy="0.18" r="0.75">
+              <stop offset="0" stop-color="#ffffff" stop-opacity="0.24"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="hako-lift" x="-30%" y="-30%" width="160%" height="160%">
+              <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2b1b8f" flood-opacity="0.3"/>
+            </filter>
+          </defs>
+          <rect width="512" height="512" rx="114" fill="url(#hako-bg)"/>
+          <rect width="512" height="512" rx="114" fill="url(#hako-glow)"/>
+          <g class="waves" fill="none" stroke="#ffffff" stroke-linecap="round">
+            <path d="M44 136 Q16 190 44 244" stroke-width="16" stroke-opacity="0.92"/>
+            <path d="M76 158 Q58 190 76 222" stroke-width="14" stroke-opacity="0.6"/>
+            <path d="M468 136 Q496 190 468 244" stroke-width="16" stroke-opacity="0.92"/>
+            <path d="M436 158 Q454 190 436 222" stroke-width="14" stroke-opacity="0.6"/>
+          </g>
+          <g class="tray">
+            <rect x="92" y="284" width="328" height="40" rx="16" fill="#e1e2fb"/>
+          </g>
+          <g class="doc" filter="url(#hako-lift)">
+            <path d="M196 56 H300 L348 104 V290 A18 18 0 0 1 330 308 H196 A18 18 0 0 1 178 290 V74 A18 18 0 0 1 196 56 Z" fill="#ffffff"/>
+            <path d="M300 56 V90 Q300 104 314 104 H348 Z" fill="#d6dafb"/>
+            <g stroke="#b9bff1" stroke-width="13" stroke-linecap="round">
+              <line x1="206" y1="140" x2="300" y2="140"/>
+              <line x1="206" y1="172" x2="322" y2="172"/>
+              <line x1="206" y1="204" x2="322" y2="204"/>
+              <line x1="206" y1="236" x2="296" y2="236"/>
+              <line x1="206" y1="268" x2="314" y2="268"/>
+            </g>
+          </g>
+          <g class="tray">
+            <rect x="70" y="318" width="372" height="128" rx="26" fill="#ffffff"/>
+            <rect x="62" y="304" width="388" height="32" rx="16" fill="#f0f0fd"/>
+            <rect x="215" y="364" width="82" height="20" rx="10" fill="#8b74f7"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section aria-labelledby="shots-title">
+      <h2 id="shots-title" data-i18n="shotsTitle">Koʻrinishi</h2>
+      <div class="shots">
+        <figure class="shot">
+          <picture>
+            <source srcset="assets/shots/mac-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="assets/shots/mac-light.webp" width="357" height="480" loading="lazy" decoding="async" alt="Mac’dagi Hako qutisi: PDF hujjat, rasm va matn" data-i18n-alt="altMac">
+          </picture>
+          <figcaption data-i18n="shotMac">Mac: silkitib chaqirilgan quti</figcaption>
+        </figure>
+        <figure class="shot phone">
+          <img src="assets/shots/iphone.webp" width="221" height="480" loading="lazy" decoding="async" alt="iPhone’dagi Hako: yetti narsa va «Hammasini yuborish» tugmasi" data-i18n-alt="altIphone">
+          <figcaption data-i18n="shotIphone">iPhone: hammasi bir joyda</figcaption>
+        </figure>
+        <figure class="shot phone">
+          <img src="assets/shots/android.webp" width="216" height="480" loading="lazy" decoding="async" alt="Android bosh ekranida chetdan chiqqan Hako qutisi" data-i18n-alt="altAndroid">
+          <figcaption data-i18n="shotAndroid">Android: ekran chetidagi quti</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-title">
+      <h2 id="features-title" data-i18n="featuresTitle">Nima qila oladi</h2>
+      <dl class="features">
+        <div><dt data-i18n="f1t">Silkitsangiz — quti</dt><dd data-i18n="f1d">Faylni, rasmni, matnni yoki havolani sudrab turib sichqonchani silkiting. ⌃⌥D yoki menyu satridagi belgi ham qutini ochadi.</dd></div>
+        <div><dt data-i18n="f2t">Kerakli joyga olib boring</dt><dd data-i18n="f2d">Hammasini birdaniga yoki bittalab istalgan ilova va papkaga sudrab chiqaring. Asl fayl joyida qoladi, boʻshagan quti esa oʻzi yoʻqoladi.</dd></div>
+        <div><dt data-i18n="f3t">Bir bosishda yuboring</dt><dd data-i18n="f3d">AirDrop, Telegram, Mail va boshqalar. ZIP qilish, JPEG’ga aylantirish va Quick Look bilan koʻrish ham bor.</dd></div>
+        <div><dt data-i18n="f4t">Android: ekran chetida</dt><dd data-i18n="f4d">Quti ekran chetida ingichka tutqich boʻlib turadi. Tortsangiz chiqadi, boshqa ilovadan faylni olib borsangiz oʻzi ochiladi.</dd></div>
+        <div><dt data-i18n="f5t">iPhone: Ulashish → Hako</dt><dd data-i18n="f5d">Istalgan ilovadan rasm, hujjat, havola va matnni Hako’ga yuboring. iOS 18’da Hako Dynamic Island va qulf ekranida turadi.</dd></div>
+        <div><dt data-i18n="f6t">19 tilda</dt><dd data-i18n="f6d">Oʻzbekcha, Xorazmcha, Русский, English va yana 15 til. Qutiga nom bering, olib tashlaganingizni qaytaring, bir narsani ikki marta tashlasangiz hazil eshitasiz.</dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="install-title">
+      <h2 id="install-title" data-i18n="installTitle">Oʻrnatish</h2>
+      <div class="install">
+        <div class="platform" id="mac">
+          <h3>Mac <a class="file" href="download/Hako-mac.zip" download>Hako-mac.zip <span class="size" data-size="mac"></span></a></h3>
+          <ol class="steps">
+            <li data-i18n="mac1">Hako-mac.zip faylini yuklab oling va ustiga ikki marta bosing. Hako ilovasi paydo boʻladi.</li>
+            <li data-i18n="mac2">Hako’ni Applications papkasiga torting.</li>
+            <li data-i18n="mac3">Birinchi ochishda macOS Hako’ni tekshira olmasligini aytadi, chunki Hako App Store’dan emas. System Settings → Privacy &amp; Security boʻlimining pastida Open Anyway’ni bosing.</li>
+            <li data-i18n="mac4">Hako menyu satrida turadi. Endi istalgan faylni sudrab turib sichqonchani silkiting.</li>
+          </ol>
+          <p class="fine" data-i18n="macNote">Hech qanday maxsus ruxsat kerak emas. Til birinchi ochishda tanlanadi, keyin uni Sozlamalarda oʻzgartirsa boʻladi.</p>
+        </div>
+
+        <div class="platform" id="android">
+          <h3>Android <a class="file" href="download/Hako.apk" download>Hako.apk <span class="size" data-size="android"></span></a></h3>
+          <ol class="steps">
+            <li data-i18n="android1">Hako.apk’ni telefonda yuklab oling va oching. Android nomaʼlum ilovalarni oʻrnatishga ruxsat soʻraydi: bir marta ruxsat bering. Play Protect ogohlantirsa, Install anyway’ni bosing.</li>
+            <li data-i18n="android2">Hako’ni oching, tilni tanlang va oxirgi kartada «Chetdagi qutini yoqish»ni bosing. Soʻraganda «Boshqa ilovalar ustida koʻrsatish»ga ruxsat bering.</li>
+            <li data-i18n="android3">Kalit kulrang boʻlsa yoki «Cheklangan sozlama» chiqsa (Android 15 va yangisi): «Ilova haqida» → ⋮ → «Cheklangan sozlamalarga ruxsat berish», keyin kalitni yoqing. Hako bu qadamlarni oʻzi ham koʻrsatadi.</li>
+          </ol>
+          <p class="fine" data-i18n="androidNote">Xiaomi, Redmi va POCO’da «Ilova haqida» → «Boshqa ruxsatlar» → «Qalqib chiquvchi oynalar»ni ham yoqing.</p>
+          <p class="fine" data-i18n="androidUpdate">Yangi versiyalar eskisining ustiga oʻrnatiladi, qutidagi narsalar saqlanib qoladi.</p>
+        </div>
+
+        <div class="platform wide" id="iphone">
+          <h3><span data-i18n="iphoneTitle">iPhone va iPad</span> <a class="file" href="download/Hako.ipa" download>Hako.ipa <span class="size" data-size="ios"></span></a></h3>
+          <p class="fine" data-i18n="iosIntro">1–4-qadamlar bir marta qilinadi. Buning uchun Mac yoki Windows kompyuter va bepul Apple ID kerak. AltStore oldin oʻrnatilgan boʻlsa (masalan, Oto uchun), darrov 5-qadamdan boshlang.</p>
+          <div class="ios-columns">
+            <ol class="steps">
+              <li><span data-i18n="ios1">Kompyuterga AltServer’ni oʻrnating:</span> <a href="https://altstore.io" rel="noopener noreferrer">altstore.io</a>. <span data-i18n="ios1win">Windows’da avval iTunes va iCloud’ni Apple saytidan oʻrnating, Microsoft Store’dagisi toʻgʻri kelmaydi.</span></li>
+              <li data-i18n="ios2">iPhone’ni kabel bilan ulang, qulfini oching va Trust’ni bosing. Keyin Wi‑Fi sync’ni yoqing: Mac’da Finder’da, Windows’da iTunes’da.</li>
+              <li data-i18n="ios3">AltServer belgisini bosing → Install AltStore → iPhone’ingizni tanlang va Apple ID’ingizni kiriting. Parol faqat Apple’ga yuboriladi.</li>
+              <li data-i18n="ios4">iPhone’da: Settings → General → VPN &amp; Device Management → Apple ID’ingiz → Trust. Keyin Settings → Privacy &amp; Security → Developer Mode’ni yoqing, telefon qayta yonadi.</li>
+              <li><span data-i18n="ios5">iPhone’da AltStore’ni oching → Sources → + → shu manzilni qoʻying:</span> <code class="command">https://student727499-cell.github.io/hako/altstore.json</code></li>
+              <li data-i18n="ios6">Shu manbadagi Hako’ni oching va Install’ni bosing. Hako bosh ekranda paydo boʻladi, yangi versiyalari ham AltStore’ning oʻzida chiqadi.</li>
+            </ol>
+            <div class="notes">
+              <p class="fine"><span data-i18n="iosManual1">Faylni oʻzingiz oʻrnatmoqchi boʻlsangiz:</span> <a href="download/Hako.ipa" download>Hako.ipa</a> <span data-i18n="iosManual2">→ AltStore → My Apps → + → shu fayl.</span></p>
+              <p class="fine" data-i18n="iosNote">Bepul Apple ID bilan Hako 7 kun ishlaydi, keyin uni yangilash kerak. Kompyutersiz yangilab turish uchun bir marta sozlang: AltStore → Settings → Set up Remote AltServer… (bunga bir marta kompyuter kerak boʻladi) va App Store’dan LocalDevVPN’ni oʻrnating. Shundan keyin iPhone Wi‑Fi’da va LocalDevVPN yoqiq boʻlsa, AltStore Hako’ni oʻzi yangilaydi. Muddat oʻtib ketsa ham qutidagi narsalar oʻchmaydi: AltStore’da Refresh All’ni bosing. Bitta iPhone’da bunday ilovalar 3 tadan oshmaydi, AltStore ham shulardan biri.</p>
+              <p class="fine" data-i18n="iosAppIds">Hako uch qismdan iborat: ilovaning oʻzi, «Ulashish → Hako» va Dynamic Island. Bepul Apple ID haftasiga 10 ta App ID beradi, Hako shundan 3 tasini oladi. Yetmasa, AltStore ular qachon boʻshashini aytadi. Kutishni xohlamasangiz, Hako.ipa’ni My Apps → + orqali oʻrnatib, Remove App Extensions’ni tanlang: Hako ishlayveradi, faqat «Ulashish → Hako» va Dynamic Island boʻlmaydi.</p>
+              <p class="fine" data-i18n="iosLimit">iPhone’da quti boshqa ilovalar ustida suzib turolmaydi: iOS bunga hech bir ilovaga ruxsat bermaydi. Shuning uchun narsalar «Ulashish → Hako» orqali qoʻshiladi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="verify" aria-labelledby="verify-title" hidden>
+      <h2 id="verify-title" data-i18n="checksumTitle">Fayl toʻgʻriligini tekshirish</h2>
+      <p><span data-i18n="checksumText">Yuklab olingan fayl shu yerdagi bilan aynan bir xil ekanini SHA‑256 orqali tekshirish mumkin. Mac’da Terminal’da:</span> <code class="command">shasum -a 256 Hako-mac.zip</code></p>
+      <dl class="sums">
+        <dt>Hako-mac.zip</dt><dd><code id="sum-mac">—</code></dd>
+        <dt>Hako.apk</dt><dd><code id="sum-android">—</code></dd>
+        <dt>Hako.ipa</dt><dd><code id="sum-ios">—</code></dd>
+      </dl>
+      <p class="fine cert"><span data-i18n="apkCert">Android ilovasining imzo sertifikati (SHA‑256). Keyingi versiyalar ham shu sertifikat bilan imzolanadi:</span> <code class="hash" id="apk-cert">—</code></p>
+    </section>
+
+    <section aria-labelledby="privacy-title">
+      <h2 id="privacy-title" data-i18n="privacyTitle">Maxfiylik va xavfsizlik</h2>
+      <ul class="plain">
+        <li data-i18n="p1">Hako internetga umuman chiqmaydi: akkaunt, server, reklama va kuzatuv yoʻq. Fayllaringiz faqat oʻz qurilmangizda turadi.</li>
+        <li data-i18n="p2">Androidda Hako internetga ruxsat ham soʻramaydi. Unga faqat boshqa ilovalar ustida koʻrsatish va bildirishnoma uchun ruxsat kerak.</li>
+        <li data-i18n="p3">Hako App Store va Google Play’dan emas, shuning uchun Mac va telefon birinchi marta ogohlantiradi. Fayllar faqat shu saytdan keladi, ularni yuqoridagi SHA‑256 bilan tekshirish mumkin.</li>
+        <li data-i18n="p4">Bu sayt kuzatuv, reklama va begona skriptlarsiz ishlaydi.</li>
+        <li><span data-i18n="p5">Xato topdingizmi yoki taklifingiz bormi? GitHub’da yozing:</span> <a href="https://github.com/student727499-cell/hako/issues" data-i18n="issues">Xato yoki taklif yozish</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p data-i18n="footer">Hako — 箱, yaponchada «quti».</p>
+    <p><a href="https://github.com/student727499-cell/hako" data-i18n="footerSource">Sayt kodi GitHub’da</a></p>
+  </footer>
+</body>
+</html>
